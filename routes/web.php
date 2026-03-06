@@ -12,7 +12,10 @@ Route::get('/chi-siamo', [PageController::class, 'about'])->name('bio');
 
 // Destinazioni
 Route::get('/destinazioni', [ServicesController::class, 'index']);
-    // ->name('destinazioni');
+// ->name('destinazioni');
 
 Route::get('/destinazioni/{slug}', [ServicesController::class, 'show']);
-    // ->name('destinazione.dettaglio');
+// ->name('destinazione.dettaglio');
+    
+Route::get('/contatti', [PageController::class, 'contact'])->name('contatti');
+// ->name('contatti');
